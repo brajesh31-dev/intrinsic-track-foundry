@@ -1,0 +1,22 @@
+name: Model discrepancy
+description: Report a bounded native-grid arithmetic discrepancy
+title: "[Model] "
+body:
+  - type: input
+    id: revision
+    attributes:
+      label: Revision and browser
+    validations:
+      required: true
+  - type: textarea
+    id: recipe
+    attributes:
+      label: Width, minimum, gap, count, mode and measured/predicted result
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Minimal synthetic reproduction and expected result
+    validations:
+      required: true
