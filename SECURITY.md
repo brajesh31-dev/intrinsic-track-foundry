@@ -1,0 +1,7 @@
+# Security and safe reporting
+
+No backend, authentication, external submission, file upload, analytics, stored user text, credentials or transaction. Recipes use finite bounded numbers and fixed enumerated mode strings, never arbitrary CSS expressions. DOM content is assigned through textContent and constructed nodes; no HTML insertion based on user data. Art URLs are chosen from fixed constant arrays. A restrictive same-origin meta CSP limits scripts, images and styles; objects, base changes and form actions are disallowed. No inline scripts. JS modifies known CSS properties via CSSOM from validated inputs.
+
+The loopback-only test server serves an allowlist of static site files. No request-derived filesystem traversal, network proxy, or remote service. CI token permissions are purpose-limited: checkout/read contents, Pages deploy with pages/id-token writes, CodeQL security-events write. Pinned actions and test dependency; no runtime package. Do not bypass normal GitHub security controls.
+
+Report suspected vulnerabilities through GitHub private vulnerability reporting if enabled; otherwise use a verified private maintainer contact, not an invented address or a public sensitive exploit. Include affected revision, browser, impact, reproducible minimal description and mitigation. Do not include tokens or private data; do not test against other systems. Public repository issues are appropriate for non-sensitive local display bugs. This is educational only, not a security guarantee.
